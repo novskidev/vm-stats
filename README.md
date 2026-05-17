@@ -145,3 +145,4 @@ You can extend the script with:
 MIT License
 
 Feel free to use, modify, and distribute this project.
+project url https://roadmap.sh/projects/server-stats
